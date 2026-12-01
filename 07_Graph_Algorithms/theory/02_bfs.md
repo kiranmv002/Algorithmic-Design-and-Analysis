@@ -12,6 +12,7 @@ Second ring = level 2 neighbors
 Spreads outward level by level.
 
 ## Algorithm Steps
+```
 1. Start at source vertex
 2. Mark it visited, add to queue
 3. While queue not empty:
@@ -20,7 +21,7 @@ Spreads outward level by level.
    c. For each unvisited neighbor v of u:
       - Mark v visited
       - Enqueue v
-
+```
 ## Example
 ```
 Graph:
