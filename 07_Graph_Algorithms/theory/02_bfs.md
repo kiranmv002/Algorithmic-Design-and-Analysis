@@ -6,11 +6,12 @@ Visit all neighbors before going deeper.
 Uses a QUEUE (FIFO).
 
 ## Real Life Analogy
+```
 Ripples in a pond when you throw a stone.
 First ring = level 1 neighbors
 Second ring = level 2 neighbors
 Spreads outward level by level.
-
+```
 ## Algorithm Steps
 ```
 1. Start at source vertex
