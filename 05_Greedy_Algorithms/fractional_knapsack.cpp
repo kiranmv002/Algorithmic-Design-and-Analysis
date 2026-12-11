@@ -17,7 +17,6 @@ struct Item {
 };
 
 double fractionalKnapsack(vector<Item>& items, int W) {
-    // Sort by value/weight ratio descending
     sort(items.begin(), items.end(), [](Item a, Item b){
         return a.ratio > b.ratio;
     });
