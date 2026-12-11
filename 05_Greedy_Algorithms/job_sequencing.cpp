@@ -16,7 +16,7 @@ struct Job {
 };
 
 void jobSequencing(vector<Job>& jobs) {
-    // Sort by profit descending
+    //profit descending
     sort(jobs.begin(), jobs.end(), [](Job a, Job b){
         return a.profit > b.profit;
     });
