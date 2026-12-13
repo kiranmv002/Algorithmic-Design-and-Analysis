@@ -71,7 +71,7 @@ bool hasCycleUnionFind(int V, vector<pair<int,int>>& edges) {
     for (auto& [u, v] : edges) {
         int pu = find(parent, u);
         int pv = find(parent, v);
-        if (pu == pv) return true; // Same component → CYCLE!
+        if (pu == pv) return true;
         parent[pu] = pv;
     }
     return false;
