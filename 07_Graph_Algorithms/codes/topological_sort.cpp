@@ -41,7 +41,6 @@ void topoSortDFS(vector<vector<int>>& adj, int V) {
 void topoSortKahn(vector<vector<int>>& adj, int V) {
     vector<int> inDegree(V, 0);
 
-    // Calculate in-degrees
     for (int u = 0; u < V; u++)
         for (int v : adj[u])
             inDegree[v]++;
