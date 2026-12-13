@@ -35,7 +35,7 @@ bool bellmanFord(int V, vector<Edge>& edges, int src,
 }
 
 int main() {
-    cout << "=== BELLMAN-FORD (GRAPH VERSION) ===\n\n";
+    cout << "==== BELLMAN-FORD (GRAPH VERSION) ===\n\n";
 
     int V = 5;
     vector<Edge> edges = {
