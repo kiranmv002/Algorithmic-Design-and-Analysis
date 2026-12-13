@@ -53,7 +53,7 @@ void printColoring(vector<int>& color, int V) {
 }
 
 int main() {
-    cout << "=== GRAPH COLORING ===\n\n";
+    cout << "==== GRAPH COLORING ====\n\n";
 
     int V = 4;
     vector<vector<int>> adj(V);
