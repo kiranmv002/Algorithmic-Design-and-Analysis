@@ -64,7 +64,7 @@ int main() {
     }
 
     // Print all solutions for 4-Queens
-    cout << "\n=== ALL SOLUTIONS FOR 4-QUEENS ===\n";
+    cout << "\n==== ALL SOLUTIONS FOR 4-QUEENS ====\n";
     int N = 4;
     vector<int> board(N, -1);
     int count = 0;
