@@ -52,7 +52,7 @@ bool hamiltonianCycle(vector<vector<int>>& adj,
         if (isSafe(adj, path, v, pos)) {
             path[pos] = v;                           // CHOOSE
             if (hamiltonianCycle(adj, path,
-                                  pos+1, V)) // EXPLORE
+                                  pos+1, V))        // EXPLORE
                 return true;
             path[pos] = -1;                          // UNCHOOSE
         }
