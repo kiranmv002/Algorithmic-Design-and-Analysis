@@ -1,9 +1,9 @@
-// ============================================================
+// ===========================================================
 // FILE: sudoku_solver.cpp
 // TOPIC: Sudoku Solver using Backtracking
 // TIME:  O(9^empty_cells)   SPACE: O(1)
 // Compile: g++ -std=c++17 -o sudoku sudoku_solver.cpp
-// ============================================================
+// ===========================================================
 #include <iostream>
 #include <vector>
 using namespace std;
