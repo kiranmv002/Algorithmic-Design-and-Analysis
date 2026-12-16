@@ -22,7 +22,7 @@ void primsMST(vector<vector<pii>>& adj, int V) {
     priority_queue<pii, vector<pii>, greater<pii>> pq; // min heap
 
     key[0] = 0;
-    pq.push({0, 0}); // {weight, vertex}
+    pq.push({0, 0}); 
 
     while (!pq.empty()) {
         auto [w, u] = pq.top(); pq.pop();
