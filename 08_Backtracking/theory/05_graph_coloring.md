@@ -68,5 +68,7 @@ Vertex 3: neighbors are 2(color=1) and 0(color=1)
 Result: colors = [1, 2, 1, 2] ✅
 
 ## Complexity
+```
 Time:  O(K^V) — K choices for V vertices
 Space: O(V)   — color array + recursion stack
+```
