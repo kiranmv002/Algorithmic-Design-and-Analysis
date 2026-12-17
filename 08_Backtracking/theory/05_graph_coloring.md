@@ -48,7 +48,7 @@ If any neighbor has color c → UNSAFE!
 ## Step by Step
 Graph: 0-1, 1-2, 2-3, 3-0 (cycle)
 K = 3 colors
-
+```
 Vertex 0: Try color 1 → Safe ✅ → color[0]=1
 Vertex 1: Try color 1 → UNSAFE (adj to 0)
            Try color 2 → Safe ✅ → color[1]=2
@@ -64,7 +64,7 @@ Vertex 3: neighbors are 2(color=1) and 0(color=1)
            color[3] = 2 ← neighbor 0 has color 1 ≠ 2 ✅
                           neighbor 2 has color 1 ≠ 2 ✅
            SAFE! → color[3]=2
-
+```
 Result: colors = [1, 2, 1, 2] ✅
 
 ## Complexity
