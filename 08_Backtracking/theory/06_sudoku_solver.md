@@ -41,14 +41,16 @@ Input:
 6. If no empty cell found → SOLVED! ✅
 
 
-
 ## Safety Check for digit d at (row, col)
+```
+
 Row check:    d not in grid[row][0..8]
 Column check: d not in grid[0..8][col]
 Box check:    Find box start:
               boxRow = (row/3) * 3
               boxCol = (col/3) * 3
               d not in 3×3 box starting at (boxRow, boxCol)
+```
 
 ## Why Backtracking Works
 Sudoku has constraints.
