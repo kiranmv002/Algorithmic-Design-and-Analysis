@@ -58,3 +58,8 @@ Invalid placements are detected EARLY.
 Backtracking prunes massive portions of search space.
 Most puzzles solved in milliseconds!
 
+## Complexity
+Time:  O(9^(empty cells)) worst case
+       (9 choices for each empty cell)
+Space: O(1) — grid is fixed size 9×9
+       O(81) recursion depth at most
