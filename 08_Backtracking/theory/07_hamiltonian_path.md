@@ -24,6 +24,7 @@ Best known algorithms are exponential.
 | Detection | Easy (degree check) | Hard |
 
 ## Example
+```
 Graph:
 0 — 1 — 2
 |       |
@@ -31,7 +32,7 @@ Graph:
 
 Hamiltonian path: 0 → 1 → 2 → 4 → 3 ✅
 All vertices visited exactly once!
-
+```
 Hamiltonian cycle: 0→1→2→4→3→0 ✅
 Returns to start!
 
