@@ -45,6 +45,7 @@ If all V vertices visited → PATH FOUND!
 If stuck → BACKTRACK.
 ```
 ## Step by Step (above graph)
+```
 path = [0], visited = {0}
 
 From 0: try 1
@@ -57,7 +58,7 @@ path = [0,1], visited = {0,1}
       path = [0,1,2,4,3], visited = {0,1,2,3,4}
       All V=5 vertices visited! ✅
       PATH FOUND: 0→1→2→4→3
-
+```
 ## Real World Applications
 → Travelling Salesman Problem (TSP)
 → Circuit board drilling
