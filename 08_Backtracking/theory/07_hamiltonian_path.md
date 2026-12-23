@@ -32,17 +32,18 @@ Graph:
 
 Hamiltonian path: 0 → 1 → 2 → 4 → 3 ✅
 All vertices visited exactly once!
-```
+
 Hamiltonian cycle: 0→1→2→4→3→0 ✅
 Returns to start!
-
+```
 ## Backtracking Approach
+```
 Start from vertex 0.
 Track visited vertices.
 At each step try all unvisited adjacent vertices.
 If all V vertices visited → PATH FOUND!
 If stuck → BACKTRACK.
-
+```
 ## Step by Step (above graph)
 path = [0], visited = {0}
 
