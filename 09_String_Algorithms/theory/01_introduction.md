@@ -34,3 +34,20 @@ Shift:   How many positions to move pattern
 ## Why Naive is Slow?
 Text    = AAAAAAAAAB (10 A's then B)
 Pattern = AAAAB
+
+Naive tries every position.
+At each mismatch, shifts by only 1.
+Rechecks characters already matched.
+→ O(N×M) worst case
+
+## KMP Key Insight
+Don't recheck characters already matched.
+When mismatch occurs → use prefix information
+to skip ahead intelligently.
+→ O(N+M) always
+
+## Rabin-Karp Key Insight
+Use HASHING to compare pattern with text window.
+Instead of comparing char by char → compare hash values.
+Use rolling hash to update in O(1).
+→ O(N+M) average case
