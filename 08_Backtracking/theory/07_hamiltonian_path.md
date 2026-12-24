@@ -66,5 +66,7 @@ path = [0,1], visited = {0,1}
 → Route planning
 
 ## Complexity
+```
 Time:  O(V!) — factorial
 Space: O(V)  — path array + visited array
+```
