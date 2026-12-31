@@ -1,9 +1,9 @@
-// ============================================================
+// ===========================================================
 // FILE: cycle_detection.cpp
 // TOPIC: Cycle Detection — Undirected and Directed
 // TIME:  O(V+E)   SPACE: O(V)
 // Compile: g++ -std=c++17 -o cycle cycle_detection.cpp
-// ============================================================
+// ===========================================================
 #include <iostream>
 #include <vector>
 using namespace std;
