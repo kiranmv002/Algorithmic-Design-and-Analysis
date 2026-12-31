@@ -93,7 +93,7 @@ int main() {
     topoSortKahn(adj, V);
     // Valid outputs: 5 4 2 3 1 0 or 4 5 2 3 0 1 etc.
 
-    // Cycle detection test
+    // Cycle detection
     cout << "\n=== CYCLE DETECTION TEST ===\n";
     int V2 = 3;
     vector<vector<int>> adj2(V2);
